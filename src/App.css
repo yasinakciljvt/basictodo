@@ -1,0 +1,111 @@
+body {
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 80px;
+  width: 100%;
+}
+
+.main {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ToDo Create Bölümü */
+.todo-create {
+  display: flex;
+  gap: 10px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+}
+
+.todo-input:focus {
+  border-color: #3498db;
+}
+
+.todo-create-button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.todo-create-button:hover {
+  background-color: #2980b9;
+}
+
+/* ToDo List Bölümü */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* Tekil ToDo Kartı */
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.todo-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.todo-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.todo-icon {
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.todo-icon:hover {
+  transform: scale(1.1);
+}
+
+/* İkonlara özel renkler */
+.todo-icons .todo-icon:nth-child(1) {
+  color: #e74c3c;
+  /* Silme ikonu kırmızı */
+}
+
+.todo-icons .todo-icon:nth-child(2) {
+  color: #f1c40f;
+  /* Düzenleme ikonu sarı */
+}
